@@ -164,6 +164,26 @@ jobs:
               print("HYCOM data is empty. Keep existing GitHub data.")
               sys.exit(0)
 
+          # Swift側の仕様に合わせて日時をUTC・小数秒6桁に統一
+          # Renderの速度（ノット）をm/sに戻す
+          for point in new_points:
+              value = point.get("estimated_time")
+              if value:
+                  dt = datetime.fromisoformat(value)
+                  if dt.tzinfo is None:
+                      dt = dt.replace(tzinfo=timezone.utc)
+                  dt = dt.astimezone(timezone.utc).replace(tzinfo=None)
+                  point["estimated_time"] = dt.isoformat(timespec="microseconds")
+
+              speed = point.get("speed")
+              if speed is not None:
+                  point["speed"] = round(float(speed) / 1.943844, 4)
+
+          # 変換後のデータを一時ファイルに保存
+          with open(new_file, "w", encoding="utf-8") as f:
+              json.dump(new_data, f, ensure_ascii=False, indent=2)
+              f.write("\n")
+
           new_time = new_points[0].get("estimated_time")
 
           if not new_time:
