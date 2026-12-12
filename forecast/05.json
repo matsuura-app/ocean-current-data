@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "generated_at": "2026-12-12T17:37:00.187377+09:00",
+  "generated_at": "2026-12-12T17:39:08.739140+09:00",
   "data": [
     {
       "time": 0,
@@ -43,12 +43,6 @@
       "estimated_time": "2026-12-12T06:00:00+09:00",
       "speed": 1.02,
       "direction": 4.27
-    },
-    {
-      "time": 7,
-      "estimated_time": "2026-12-12T07:00:00+09:00",
-      "speed": 0.83,
-      "direction": 7.67
     },
     {
       "time": 8,
@@ -163,18 +157,6 @@
       "estimated_time": "2026-12-13T02:00:00+09:00",
       "speed": 0.65,
       "direction": 180.73
-    },
-    {
-      "time": 27,
-      "estimated_time": "2026-12-13T03:00:00+09:00",
-      "speed": 0.39,
-      "direction": 197.83
-    },
-    {
-      "time": 28,
-      "estimated_time": "2026-12-13T04:00:00+09:00",
-      "speed": 0.2,
-      "direction": 307.9
     },
     {
       "time": 29,
