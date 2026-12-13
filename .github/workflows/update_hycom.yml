@@ -175,9 +175,6 @@ jobs:
                   dt = dt.astimezone(timezone.utc).replace(tzinfo=None)
                   point["estimated_time"] = dt.isoformat(timespec="microseconds")
 
-              speed = point.get("speed")
-              if speed is not None:
-                  point["speed"] = round(float(speed) / 1.943844, 4)
 
           # 変換後のデータを一時ファイルに保存
           with open(new_file, "w", encoding="utf-8") as f:
