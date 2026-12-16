@@ -181,7 +181,7 @@ jobs:
               json.dump(new_data, f, ensure_ascii=False, indent=2)
               f.write("\n")
 
-          new_time = new_points[0].get("estimated_time")
+          new_time = new_points[-1].get("estimated_time")
 
           if not new_time:
               print("estimated_time is missing. Keep existing GitHub data.")
@@ -213,7 +213,7 @@ jobs:
               os.replace(new_file, old_file)
               sys.exit(0)
 
-          old_time = old_points[0].get("estimated_time")
+          old_time = old_points[-1].get("estimated_time")
 
           if not old_time:
               print("Existing estimated_time is missing. Saving new data.")
@@ -226,7 +226,7 @@ jobs:
           print("New     :", new_dt.isoformat())
 
           # 新しいデータの時だけ保存
-          if new_dt > old_dt:
+          if new_dt >= old_dt:
               print("NEW HYCOM DATA -> UPDATE")
               os.replace(new_file, old_file)
           else:
