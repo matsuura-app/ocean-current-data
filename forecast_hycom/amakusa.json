@@ -3,339 +3,339 @@
   "data": [
     {
       "hour_offset": 0.0,
-      "estimated_time": "2026-12-23T15:00:00.000000",
-      "speed": 0.19,
-      "direction": 220.1
+      "estimated_time": "2026-12-24T15:00:00.000000",
+      "speed": 0.2,
+      "direction": 236.2
     },
     {
       "hour_offset": 3.0,
-      "estimated_time": "2026-12-23T18:00:00.000000",
+      "estimated_time": "2026-12-24T18:00:00.000000",
       "speed": 0.19,
-      "direction": 199.9
+      "direction": 191.6
     },
     {
       "hour_offset": 6.0,
-      "estimated_time": "2026-12-23T21:00:00.000000",
-      "speed": 0.25,
-      "direction": 265.5
+      "estimated_time": "2026-12-24T21:00:00.000000",
+      "speed": 0.22,
+      "direction": 247.2
     },
     {
       "hour_offset": 9.0,
-      "estimated_time": "2026-12-24T00:00:00.000000",
-      "speed": 0.36,
-      "direction": 269.7
+      "estimated_time": "2026-12-25T00:00:00.000000",
+      "speed": 0.42,
+      "direction": 260.6
     },
     {
       "hour_offset": 12.0,
-      "estimated_time": "2026-12-24T03:00:00.000000",
-      "speed": 0.27,
-      "direction": 241.5
+      "estimated_time": "2026-12-25T03:00:00.000000",
+      "speed": 0.32,
+      "direction": 222.7
     },
     {
       "hour_offset": 15.0,
-      "estimated_time": "2026-12-24T06:00:00.000000",
-      "speed": 0.16,
-      "direction": 225.7
+      "estimated_time": "2026-12-25T06:00:00.000000",
+      "speed": 0.41,
+      "direction": 169.8
     },
     {
       "hour_offset": 18.0,
-      "estimated_time": "2026-12-24T09:00:00.000000",
-      "speed": 0.2,
-      "direction": 280.2
+      "estimated_time": "2026-12-25T09:00:00.000000",
+      "speed": 0.35,
+      "direction": 186.2
     },
     {
       "hour_offset": 21.0,
-      "estimated_time": "2026-12-24T12:00:00.000000",
-      "speed": 0.27,
-      "direction": 268.9
+      "estimated_time": "2026-12-25T12:00:00.000000",
+      "speed": 0.37,
+      "direction": 212.3
     },
     {
       "hour_offset": 24.0,
-      "estimated_time": "2026-12-24T15:00:00.000000",
-      "speed": 0.19,
-      "direction": 238.8
+      "estimated_time": "2026-12-25T15:00:00.000000",
+      "speed": 0.41,
+      "direction": 210.3
     },
     {
       "hour_offset": 27.0,
-      "estimated_time": "2026-12-24T18:00:00.000000",
-      "speed": 0.19,
-      "direction": 191.2
-    },
-    {
-      "hour_offset": 30.0,
-      "estimated_time": "2026-12-24T21:00:00.000000",
-      "speed": 0.21,
-      "direction": 252.9
-    },
-    {
-      "hour_offset": 33.0,
-      "estimated_time": "2026-12-25T00:00:00.000000",
-      "speed": 0.37,
-      "direction": 269.4
-    },
-    {
-      "hour_offset": 36.0,
-      "estimated_time": "2026-12-25T03:00:00.000000",
-      "speed": 0.32,
-      "direction": 208.1
-    },
-    {
-      "hour_offset": 39.0,
-      "estimated_time": "2026-12-25T06:00:00.000000",
-      "speed": 0.43,
-      "direction": 175.5
-    },
-    {
-      "hour_offset": 42.0,
-      "estimated_time": "2026-12-25T09:00:00.000000",
-      "speed": 0.32,
-      "direction": 196.9
-    },
-    {
-      "hour_offset": 45.0,
-      "estimated_time": "2026-12-25T12:00:00.000000",
-      "speed": 0.33,
-      "direction": 230.6
-    },
-    {
-      "hour_offset": 48.0,
-      "estimated_time": "2026-12-25T15:00:00.000000",
-      "speed": 0.31,
-      "direction": 211.1
-    },
-    {
-      "hour_offset": 51.0,
       "estimated_time": "2026-12-25T18:00:00.000000",
-      "speed": 0.37,
-      "direction": 174.2
-    },
-    {
-      "hour_offset": 54.0,
-      "estimated_time": "2026-12-25T21:00:00.000000",
-      "speed": 0.34,
-      "direction": 194.9
-    },
-    {
-      "hour_offset": 57.0,
-      "estimated_time": "2026-12-26T00:00:00.000000",
-      "speed": 0.29,
-      "direction": 247.6
-    },
-    {
-      "hour_offset": 60.0,
-      "estimated_time": "2026-12-26T03:00:00.000000",
-      "speed": 0.22,
-      "direction": 211.1
-    },
-    {
-      "hour_offset": 63.0,
-      "estimated_time": "2026-12-26T06:00:00.000000",
-      "speed": 0.33,
-      "direction": 168.9
-    },
-    {
-      "hour_offset": 66.0,
-      "estimated_time": "2026-12-26T09:00:00.000000",
-      "speed": 0.25,
-      "direction": 182.5
-    },
-    {
-      "hour_offset": 69.0,
-      "estimated_time": "2026-12-26T12:00:00.000000",
-      "speed": 0.22,
-      "direction": 231.6
-    },
-    {
-      "hour_offset": 72.0,
-      "estimated_time": "2026-12-26T15:00:00.000000",
-      "speed": 0.19,
-      "direction": 238.2
-    },
-    {
-      "hour_offset": 75.0,
-      "estimated_time": "2026-12-26T18:00:00.000000",
-      "speed": 0.15,
-      "direction": 168.0
-    },
-    {
-      "hour_offset": 78.0,
-      "estimated_time": "2026-12-26T21:00:00.000000",
-      "speed": 0.2,
-      "direction": 195.4
-    },
-    {
-      "hour_offset": 81.0,
-      "estimated_time": "2026-12-27T00:00:00.000000",
-      "speed": 0.28,
-      "direction": 287.1
-    },
-    {
-      "hour_offset": 84.0,
-      "estimated_time": "2026-12-27T03:00:00.000000",
-      "speed": 0.16,
-      "direction": 263.2
-    },
-    {
-      "hour_offset": 87.0,
-      "estimated_time": "2026-12-27T06:00:00.000000",
-      "speed": 0.11,
-      "direction": 153.2
-    },
-    {
-      "hour_offset": 90.0,
-      "estimated_time": "2026-12-27T09:00:00.000000",
-      "speed": 0.16,
-      "direction": 120.8
-    },
-    {
-      "hour_offset": 93.0,
-      "estimated_time": "2026-12-27T12:00:00.000000",
-      "speed": 0.04,
-      "direction": 223.9
-    },
-    {
-      "hour_offset": 96.0,
-      "estimated_time": "2026-12-27T15:00:00.000000",
-      "speed": 0.12,
-      "direction": 280.3
-    },
-    {
-      "hour_offset": 99.0,
-      "estimated_time": "2026-12-27T18:00:00.000000",
-      "speed": 0.06,
-      "direction": 189.3
-    },
-    {
-      "hour_offset": 102.0,
-      "estimated_time": "2026-12-27T21:00:00.000000",
-      "speed": 0.07,
-      "direction": 191.1
-    },
-    {
-      "hour_offset": 105.0,
-      "estimated_time": "2026-12-28T00:00:00.000000",
-      "speed": 0.2,
-      "direction": 305.7
-    },
-    {
-      "hour_offset": 108.0,
-      "estimated_time": "2026-12-28T03:00:00.000000",
-      "speed": 0.27,
-      "direction": 323.2
-    },
-    {
-      "hour_offset": 111.0,
-      "estimated_time": "2026-12-28T06:00:00.000000",
-      "speed": 0.08,
-      "direction": 350.5
-    },
-    {
-      "hour_offset": 114.0,
-      "estimated_time": "2026-12-28T09:00:00.000000",
-      "speed": 0.14,
-      "direction": 74.9
-    },
-    {
-      "hour_offset": 117.0,
-      "estimated_time": "2026-12-28T12:00:00.000000",
-      "speed": 0.08,
-      "direction": 322.0
-    },
-    {
-      "hour_offset": 120.0,
-      "estimated_time": "2026-12-28T15:00:00.000000",
-      "speed": 0.22,
-      "direction": 310.3
-    },
-    {
-      "hour_offset": 123.0,
-      "estimated_time": "2026-12-28T18:00:00.000000",
-      "speed": 0.06,
-      "direction": 299.5
-    },
-    {
-      "hour_offset": 126.0,
-      "estimated_time": "2026-12-28T21:00:00.000000",
-      "speed": 0.1,
-      "direction": 34.3
-    },
-    {
-      "hour_offset": 129.0,
-      "estimated_time": "2026-12-29T00:00:00.000000",
-      "speed": 0.18,
-      "direction": 329.7
-    },
-    {
-      "hour_offset": 132.0,
-      "estimated_time": "2026-12-29T03:00:00.000000",
-      "speed": 0.4,
-      "direction": 331.2
-    },
-    {
-      "hour_offset": 135.0,
-      "estimated_time": "2026-12-29T06:00:00.000000",
-      "speed": 0.21,
-      "direction": 6.9
-    },
-    {
-      "hour_offset": 138.0,
-      "estimated_time": "2026-12-29T09:00:00.000000",
-      "speed": 0.17,
-      "direction": 71.8
-    },
-    {
-      "hour_offset": 141.0,
-      "estimated_time": "2026-12-29T12:00:00.000000",
-      "speed": 0.18,
-      "direction": 78.8
-    },
-    {
-      "hour_offset": 144.0,
-      "estimated_time": "2026-12-29T15:00:00.000000",
-      "speed": 0.14,
-      "direction": 179.2
-    },
-    {
-      "hour_offset": 147.0,
-      "estimated_time": "2026-12-29T18:00:00.000000",
-      "speed": 0.22,
+      "speed": 0.35,
       "direction": 197.4
     },
     {
-      "hour_offset": 150.0,
-      "estimated_time": "2026-12-29T21:00:00.000000",
-      "speed": 0.34,
-      "direction": 177.1
+      "hour_offset": 30.0,
+      "estimated_time": "2026-12-25T21:00:00.000000",
+      "speed": 0.26,
+      "direction": 180.0
     },
     {
-      "hour_offset": 153.0,
-      "estimated_time": "2026-12-30T00:00:00.000000",
-      "speed": 0.35,
-      "direction": 189.2
+      "hour_offset": 33.0,
+      "estimated_time": "2026-12-26T00:00:00.000000",
+      "speed": 0.17,
+      "direction": 243.0
     },
     {
-      "hour_offset": 156.0,
-      "estimated_time": "2026-12-30T03:00:00.000000",
-      "speed": 0.29,
-      "direction": 245.2
+      "hour_offset": 36.0,
+      "estimated_time": "2026-12-26T03:00:00.000000",
+      "speed": 0.24,
+      "direction": 201.4
     },
     {
-      "hour_offset": 159.0,
-      "estimated_time": "2026-12-30T06:00:00.000000",
-      "speed": 0.27,
+      "hour_offset": 39.0,
+      "estimated_time": "2026-12-26T06:00:00.000000",
+      "speed": 0.37,
+      "direction": 166.0
+    },
+    {
+      "hour_offset": 42.0,
+      "estimated_time": "2026-12-26T09:00:00.000000",
+      "speed": 0.3,
+      "direction": 180.0
+    },
+    {
+      "hour_offset": 45.0,
+      "estimated_time": "2026-12-26T12:00:00.000000",
+      "speed": 0.26,
       "direction": 236.5
     },
     {
-      "hour_offset": 162.0,
-      "estimated_time": "2026-12-30T09:00:00.000000",
+      "hour_offset": 48.0,
+      "estimated_time": "2026-12-26T15:00:00.000000",
+      "speed": 0.26,
+      "direction": 238.0
+    },
+    {
+      "hour_offset": 51.0,
+      "estimated_time": "2026-12-26T18:00:00.000000",
       "speed": 0.15,
-      "direction": 193.6
+      "direction": 171.0
+    },
+    {
+      "hour_offset": 54.0,
+      "estimated_time": "2026-12-26T21:00:00.000000",
+      "speed": 0.18,
+      "direction": 180.6
+    },
+    {
+      "hour_offset": 57.0,
+      "estimated_time": "2026-12-27T00:00:00.000000",
+      "speed": 0.2,
+      "direction": 277.3
+    },
+    {
+      "hour_offset": 60.0,
+      "estimated_time": "2026-12-27T03:00:00.000000",
+      "speed": 0.24,
+      "direction": 277.4
+    },
+    {
+      "hour_offset": 63.0,
+      "estimated_time": "2026-12-27T06:00:00.000000",
+      "speed": 0.09,
+      "direction": 254.1
+    },
+    {
+      "hour_offset": 66.0,
+      "estimated_time": "2026-12-27T09:00:00.000000",
+      "speed": 0.1,
+      "direction": 23.7
+    },
+    {
+      "hour_offset": 69.0,
+      "estimated_time": "2026-12-27T12:00:00.000000",
+      "speed": 0.08,
+      "direction": 326.1
+    },
+    {
+      "hour_offset": 72.0,
+      "estimated_time": "2026-12-27T15:00:00.000000",
+      "speed": 0.16,
+      "direction": 270.0
+    },
+    {
+      "hour_offset": 75.0,
+      "estimated_time": "2026-12-27T18:00:00.000000",
+      "speed": 0.07,
+      "direction": 215.9
+    },
+    {
+      "hour_offset": 78.0,
+      "estimated_time": "2026-12-27T21:00:00.000000",
+      "speed": 0.08,
+      "direction": 170.2
+    },
+    {
+      "hour_offset": 81.0,
+      "estimated_time": "2026-12-28T00:00:00.000000",
+      "speed": 0.18,
+      "direction": 301.2
+    },
+    {
+      "hour_offset": 84.0,
+      "estimated_time": "2026-12-28T03:00:00.000000",
+      "speed": 0.25,
+      "direction": 308.9
+    },
+    {
+      "hour_offset": 87.0,
+      "estimated_time": "2026-12-28T06:00:00.000000",
+      "speed": 0.06,
+      "direction": 256.2
+    },
+    {
+      "hour_offset": 90.0,
+      "estimated_time": "2026-12-28T09:00:00.000000",
+      "speed": 0.07,
+      "direction": 96.8
+    },
+    {
+      "hour_offset": 93.0,
+      "estimated_time": "2026-12-28T12:00:00.000000",
+      "speed": 0.05,
+      "direction": 335.5
+    },
+    {
+      "hour_offset": 96.0,
+      "estimated_time": "2026-12-28T15:00:00.000000",
+      "speed": 0.13,
+      "direction": 293.1
+    },
+    {
+      "hour_offset": 99.0,
+      "estimated_time": "2026-12-28T18:00:00.000000",
+      "speed": 0.07,
+      "direction": 240.6
+    },
+    {
+      "hour_offset": 102.0,
+      "estimated_time": "2026-12-28T21:00:00.000000",
+      "speed": 0.07,
+      "direction": 168.9
+    },
+    {
+      "hour_offset": 105.0,
+      "estimated_time": "2026-12-29T00:00:00.000000",
+      "speed": 0.12,
+      "direction": 283.1
+    },
+    {
+      "hour_offset": 108.0,
+      "estimated_time": "2026-12-29T03:00:00.000000",
+      "speed": 0.32,
+      "direction": 305.6
+    },
+    {
+      "hour_offset": 111.0,
+      "estimated_time": "2026-12-29T06:00:00.000000",
+      "speed": 0.12,
+      "direction": 304.2
+    },
+    {
+      "hour_offset": 114.0,
+      "estimated_time": "2026-12-29T09:00:00.000000",
+      "speed": 0.09,
+      "direction": 126.5
+    },
+    {
+      "hour_offset": 117.0,
+      "estimated_time": "2026-12-29T12:00:00.000000",
+      "speed": 0.04,
+      "direction": 219.3
+    },
+    {
+      "hour_offset": 120.0,
+      "estimated_time": "2026-12-29T15:00:00.000000",
+      "speed": 0.17,
+      "direction": 286.2
+    },
+    {
+      "hour_offset": 123.0,
+      "estimated_time": "2026-12-29T18:00:00.000000",
+      "speed": 0.15,
+      "direction": 252.2
+    },
+    {
+      "hour_offset": 126.0,
+      "estimated_time": "2026-12-29T21:00:00.000000",
+      "speed": 0.12,
+      "direction": 217.3
+    },
+    {
+      "hour_offset": 129.0,
+      "estimated_time": "2026-12-30T00:00:00.000000",
+      "speed": 0.11,
+      "direction": 246.3
+    },
+    {
+      "hour_offset": 132.0,
+      "estimated_time": "2026-12-30T03:00:00.000000",
+      "speed": 0.17,
+      "direction": 275.6
+    },
+    {
+      "hour_offset": 135.0,
+      "estimated_time": "2026-12-30T06:00:00.000000",
+      "speed": 0.18,
+      "direction": 216.9
+    },
+    {
+      "hour_offset": 138.0,
+      "estimated_time": "2026-12-30T09:00:00.000000",
+      "speed": 0.22,
+      "direction": 181.8
+    },
+    {
+      "hour_offset": 141.0,
+      "estimated_time": "2026-12-30T12:00:00.000000",
+      "speed": 0.24,
+      "direction": 185.1
+    },
+    {
+      "hour_offset": 144.0,
+      "estimated_time": "2026-12-30T15:00:00.000000",
+      "speed": 0.21,
+      "direction": 225.0
+    },
+    {
+      "hour_offset": 147.0,
+      "estimated_time": "2026-12-30T18:00:00.000000",
+      "speed": 0.21,
+      "direction": 223.7
+    },
+    {
+      "hour_offset": 150.0,
+      "estimated_time": "2026-12-30T21:00:00.000000",
+      "speed": 0.17,
+      "direction": 195.0
+    },
+    {
+      "hour_offset": 153.0,
+      "estimated_time": "2026-12-31T00:00:00.000000",
+      "speed": 0.12,
+      "direction": 188.5
+    },
+    {
+      "hour_offset": 156.0,
+      "estimated_time": "2026-12-31T03:00:00.000000",
+      "speed": 0.09,
+      "direction": 242.0
+    },
+    {
+      "hour_offset": 159.0,
+      "estimated_time": "2026-12-31T06:00:00.000000",
+      "speed": 0.15,
+      "direction": 222.5
+    },
+    {
+      "hour_offset": 162.0,
+      "estimated_time": "2026-12-31T09:00:00.000000",
+      "speed": 0.15,
+      "direction": 194.8
     },
     {
       "hour_offset": 165.0,
-      "estimated_time": "2026-12-30T12:00:00.000000",
-      "speed": 0.08,
-      "direction": 177.9
+      "estimated_time": "2026-12-31T12:00:00.000000",
+      "speed": 0.13,
+      "direction": 192.4
     }
   ]
 }
